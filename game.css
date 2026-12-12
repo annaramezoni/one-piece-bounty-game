@@ -26,16 +26,16 @@
 /* ==== Flip ==== */
 
 .card-game__front-back {
-  width: 358px;
-  height: 480px;
+  width: 278px;
+  height: 400px;
   position: relative;
   transform-style: preserve-3d;
   transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
   cursor: pointer;
 }
 .card-game__front-back img {
-  width: 358px;
-  height: 480px;
+  width: 278px;
+  height: 400px;
 }
 
 .card-game__front-back.--active {
